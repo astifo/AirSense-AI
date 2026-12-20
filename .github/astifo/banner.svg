@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="310" viewBox="0 0 1080 310">
+<title>AirSense-AI · CYGNIX  /  2026</title>
+
+<defs>
+ <linearGradient id="enamel" x2=".3" y2="1">
+  <stop stop-color="#fff"/><stop offset=".38" stop-color="#e8ddff"/>
+  <stop offset=".76" stop-color="#9468ff"/><stop offset="1" stop-color="#432694"/>
+ </linearGradient>
+ <linearGradient id="glass" x2=".25" y2="1">
+  <stop stop-color="#6758ac"/><stop offset=".43" stop-color="#191238"/><stop offset="1" stop-color="#05091e"/>
+ </linearGradient>
+ <linearGradient id="gold" x2=".2" y2="1">
+  <stop stop-color="#fff59a"/><stop offset=".55" stop-color="#ffc049"/><stop offset="1" stop-color="#e76863"/>
+ </linearGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+ <g id="pilot" stroke-linejoin="round">
+  <path d="M-22 82Q-15 124 -6 130L1 105L9 137L25 79" fill="#49e8ff" class="spark"/>
+  <path d="M-8 85L1 116 13 81" fill="#fff"/>
+  <path d="M-48 45Q-42 101 0 98T48 45" fill="url(#enamel)" stroke="#251957" stroke-width="4"/>
+  <path d="M-16 71L0 80 16 71" stroke="#462696" stroke-width="6" fill="none"/>
+  <path d="M12 44Q70 42 91 15L83 36 120 32Q89 65 31 59" fill="url(#gold)"/>
+  <path d="M-46 39Q0 63 47 38L40 61Q1 78 -44 59Z" fill="url(#gold)"/>
+  <g id="ear">
+   <path d="M-77 -24L-86 -104Q-86 -115 -73 -107L-16 -66" fill="url(#enamel)" stroke="#311868" stroke-width="4"/>
+   <path d="M-68 -48L-75 -93 -40 -65" fill="#281c55"/>
+   <path d="M-67 -66L-69 -81 -53 -69" fill="#57ffec"/>
+  </g>
+  <use href="#ear" transform="scale(-1 1)"/>
+  <rect x="-99" y="-36" width="198" height="59" rx="22" fill="url(#gold)" stroke="#32185e" stroke-width="5"/>
+  <rect x="-87" y="-79" width="174" height="137" rx="63" fill="url(#enamel)" stroke="#513798" stroke-width="3"/>
+  <path d="M-61 -61Q-29 -83 29 -71" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <rect x="-76" y="-55" width="152" height="100" rx="47" fill="url(#glass)" stroke="#372864" stroke-width="4"/>
+  <path d="M-63 -27Q-46 -60 38 -46Q-20 -46 -63 -27" fill="#b6a1ff"/>
+  <g fill="#63fff3" class="blink">
+   <rect id="eye" x="-44" y="-21" width="19" height="37" rx="9"/>
+   <use href="#eye" transform="translate(64)"/>
+   <g filter="url(#glow)"><use href="#eye"/><use href="#eye" transform="translate(64)"/></g>
+  </g>
+  <path d="M-12 12Q-6 20 0 12Q6 20 12 12" fill="none" stroke="#70fdeb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-61 14h11M50 14h11" stroke="#ff91cb" stroke-width="5" stroke-linecap="round"/>
+  <g fill="url(#enamel)" stroke="#332368" stroke-width="3">
+   <ellipse cx="-61" cy="69" rx="17" ry="23" transform="rotate(30 -61 69)"/>
+   <ellipse cx="61" cy="69" rx="17" ry="23" transform="rotate(-30 61 69)"/>
+  </g>
+ </g>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .hover{animation:flight 5s ease-in-out infinite}
+ .blink{animation:blink 4s infinite}
+ .spark{animation:pulse 1.3s ease-in-out infinite alternate}
+ .comet{animation:shoot 4s linear infinite}
+ .halo{animation:glow 3s ease-in-out infinite alternate}
+ .scene{animation:drift 7s ease-in-out infinite}
+ .star{animation:twinkle 2.8s ease-in-out infinite alternate}
+ .bars path{transform-box:fill-box;transform-origin:center;animation:beat 1s ease-in-out infinite alternate}
+ .rings ellipse{animation:turn 6s ease-in-out infinite alternate}
+ .tiles rect{animation:pulse 1.8s ease-in-out infinite alternate}
+ .radar circle,.nodes circle{animation:twinkle 1.7s ease-in-out infinite alternate}
+ @keyframes flight{0%,100%{transform:translate(0,5px)}32%{transform:translate(9px,-16px) rotate(-7deg)}70%{transform:translate(-7px,-5px) rotate(4deg)}}
+ @keyframes drift{50%{transform:translate(-6px,7px) rotate(-4deg)}}
+ @keyframes turn{to{rotate:38deg}}
+ @keyframes beat{to{transform:scaleY(.27)}}
+ @keyframes twinkle{from{opacity:.14}to{opacity:1}}
+ @keyframes glow{from{opacity:.22}to{opacity:.84}}
+ @keyframes shoot{to{stroke-dashoffset:-600}}
+ @keyframes pulse{to{opacity:.34}}
+ @keyframes blink{0%,44%,50%,100%{transform:scaleY(1)}47%{transform:scaleY(.08)}}
+}
+</style>
+
+<defs>
+ <radialGradient id="bg" cx=".81" cy=".56" r=".76"><stop stop-color="#602c98"/><stop offset=".47" stop-color="#2a1351"/><stop offset="1" stop-color="#0c0821"/></radialGradient>
+ <linearGradient id="tone"><stop stop-color="#fff"/><stop offset="1" stop-color="#ceb1ff"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#b074ff"/><stop offset="1" stop-color="#a35cf9" stop-opacity="0"/></radialGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#c4a6ff" opacity=".26"/></pattern>
+</defs>
+<rect width="1080" height="310" rx="22" fill="url(#bg)"/>
+<ellipse class="halo" cx="859" cy="154" rx="195" ry="151" opacity=".5" fill="url(#aura)"/><rect x="646" width="426" height="310" fill="url(#grid)"/>
+<g font-family="Consolas,monospace" font-size="20" font-weight="bold" letter-spacing="2">
+<text x="46" y="253" fill="#ff8c9d" letter-spacing="1">0ff5cr!pt</text>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="40" y="142" font-style="italic" font-weight="900" font-size="87" letter-spacing="-3" fill="url(#tone)">AirSense-AI</text>
+<text x="45" y="197" font-size="29" fill="#efe8ff">Cygnix’26</text>
+</g>
+<circle class="star" cx="680" cy="22" r="1.0" style="animation-delay:-0.00s" fill="#f7e6ff"/><circle class="star" cx="777" cy="75" r="1.48" style="animation-delay:-0.37s" fill="#f7e6ff"/><circle class="star" cx="874" cy="128" r="1.96" style="animation-delay:-0.74s" fill="#f7e6ff"/><circle class="star" cx="971" cy="181" r="1.0" style="animation-delay:-1.11s" fill="#f7e6ff"/><circle class="star" cx="703" cy="234" r="1.48" style="animation-delay:-1.48s" fill="#f7e6ff"/><circle class="star" cx="800" cy="25" r="1.96" style="animation-delay:-1.85s" fill="#f7e6ff"/><circle class="star" cx="897" cy="78" r="1.0" style="animation-delay:-2.22s" fill="#f7e6ff"/><circle class="star" cx="994" cy="131" r="1.48" style="animation-delay:-2.59s" fill="#f7e6ff"/><circle class="star" cx="726" cy="184" r="1.96" style="animation-delay:-2.96s" fill="#f7e6ff"/><circle class="star" cx="823" cy="237" r="1.0" style="animation-delay:-3.33s" fill="#f7e6ff"/><circle class="star" cx="920" cy="28" r="1.48" style="animation-delay:-3.70s" fill="#f7e6ff"/><circle class="star" cx="1017" cy="81" r="1.96" style="animation-delay:-4.07s" fill="#f7e6ff"/><circle class="star" cx="749" cy="134" r="1.0" style="animation-delay:-4.44s" fill="#f7e6ff"/><circle class="star" cx="846" cy="187" r="1.48" style="animation-delay:-4.81s" fill="#f7e6ff"/><circle class="star" cx="943" cy="240" r="1.96" style="animation-delay:-5.18s" fill="#f7e6ff"/><circle class="star" cx="1040" cy="31" r="1.0" style="animation-delay:-5.55s" fill="#f7e6ff"/><circle class="star" cx="772" cy="84" r="1.48" style="animation-delay:-5.92s" fill="#f7e6ff"/><g transform="translate(859 150)" fill="none" stroke="#70e9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g class="scene trace">
+<path d="M-186 -4L-180 3L-174 9L-168 13L-162 15L-156 16L-150 15L-144 12L-138 7L-132 1L-126 -7L-120 -15L-114 -25L-108 -34L-102 -45L-96 -54L-90 -64L-84 -73L-78 -80L-72 -87L-66 -91L-60 -95L-54 -96L-48 -96L-42 -93L-36 -89L-30 -84L-24 -77L-18 -69L-12 -60L-6 -50L0 -40L6 -30L12 -20L18 -11L24 -3L30 4L36 9L42 13L48 16L54 16L60 15L66 11L72 7L78 0L84 -7L90 -16L96 -26L102 -35L108 -46L114 -55L120 -65L126 -73L132 -81L138 -87L144 -92L150 -95L156 -96L162 -95L168 -93L174 -89L180 -83L186 -76" opacity=".52"/><path d="M-186 -4L-180 3L-174 9L-168 13L-162 15L-156 16L-150 15L-144 12L-138 7L-132 1L-126 -7L-120 -15L-114 -25L-108 -34L-102 -45L-96 -54L-90 -64L-84 -73L-78 -80L-72 -87L-66 -91L-60 -95L-54 -96L-48 -96L-42 -93L-36 -89L-30 -84L-24 -77L-18 -69L-12 -60L-6 -50L0 -40L6 -30L12 -20L18 -11L24 -3L30 4L36 9L42 13L48 16L54 16L60 15L66 11L72 7L78 0L84 -7L90 -16L96 -26L102 -35L108 -46L114 -55L120 -65L126 -73L132 -81L138 -87L144 -92L150 -95L156 -96L162 -95L168 -93L174 -89L180 -83L186 -76" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 10L-180 16L-174 20L-168 23L-162 24L-156 23L-150 21L-144 16L-138 10L-132 3L-126 -5L-120 -14L-114 -24L-108 -34L-102 -44L-96 -54L-90 -63L-84 -71L-78 -77L-72 -82L-66 -86L-60 -88L-54 -88L-48 -86L-42 -82L-36 -77L-30 -71L-24 -63L-18 -54L-12 -44L-6 -34L0 -24L6 -14L12 -5L18 3L24 10L30 16L36 21L42 23L48 24L54 23L60 20L66 16L72 10L78 2L84 -6L90 -15L96 -25L102 -35L108 -45L114 -55L120 -64L126 -71L132 -78L138 -83L144 -86L150 -88L156 -88L162 -86L168 -82L174 -77L180 -70L186 -62" opacity=".52"/><path d="M-186 10L-180 16L-174 20L-168 23L-162 24L-156 23L-150 21L-144 16L-138 10L-132 3L-126 -5L-120 -14L-114 -24L-108 -34L-102 -44L-96 -54L-90 -63L-84 -71L-78 -77L-72 -82L-66 -86L-60 -88L-54 -88L-48 -86L-42 -82L-36 -77L-30 -71L-24 -63L-18 -54L-12 -44L-6 -34L0 -24L6 -14L12 -5L18 3L24 10L30 16L36 21L42 23L48 24L54 23L60 20L66 16L72 10L78 2L84 -6L90 -15L96 -25L102 -35L108 -45L114 -55L120 -64L126 -71L132 -78L138 -83L144 -86L150 -88L156 -88L162 -86L168 -82L174 -77L180 -70L186 -62" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 23L-180 27L-174 31L-168 32L-162 32L-156 29L-150 25L-144 20L-138 13L-132 5L-126 -4L-120 -14L-114 -24L-108 -34L-102 -44L-96 -53L-90 -61L-84 -68L-78 -73L-72 -77L-66 -80L-60 -80L-54 -79L-48 -75L-42 -71L-36 -64L-30 -57L-24 -48L-18 -38L-12 -28L-6 -18L0 -9L6 1L12 9L18 17L24 23L30 28L36 31L42 32L48 31L54 29L60 25L66 19L72 12L78 4L84 -5L90 -15L96 -25L102 -35L108 -45L114 -54L120 -62L126 -68L132 -74L138 -78L144 -80L150 -80L156 -78L162 -75L168 -70L174 -64L180 -56L186 -47" opacity=".52"/><path d="M-186 23L-180 27L-174 31L-168 32L-162 32L-156 29L-150 25L-144 20L-138 13L-132 5L-126 -4L-120 -14L-114 -24L-108 -34L-102 -44L-96 -53L-90 -61L-84 -68L-78 -73L-72 -77L-66 -80L-60 -80L-54 -79L-48 -75L-42 -71L-36 -64L-30 -57L-24 -48L-18 -38L-12 -28L-6 -18L0 -9L6 1L12 9L18 17L24 23L30 28L36 31L42 32L48 31L54 29L60 25L66 19L72 12L78 4L84 -5L90 -15L96 -25L102 -35L108 -45L114 -54L120 -62L126 -68L132 -74L138 -78L144 -80L150 -80L156 -78L162 -75L168 -70L174 -64L180 -56L186 -47" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 34L-180 38L-174 40L-168 40L-162 38L-156 34L-150 29L-144 23L-138 15L-132 6L-126 -4L-120 -14L-114 -24L-108 -34L-102 -43L-96 -51L-90 -58L-84 -64L-78 -69L-72 -71L-66 -72L-60 -71L-54 -68L-48 -64L-42 -58L-36 -50L-30 -42L-24 -33L-18 -23L-12 -13L-6 -3L0 7L6 16L12 23L18 30L24 35L30 38L36 40L42 40L48 38L54 34L60 29L66 22L72 14L78 5L84 -5L90 -15L96 -25L102 -35L108 -44L114 -52L120 -59L126 -65L132 -69L138 -71L144 -72L150 -71L156 -68L162 -63L168 -57L174 -50L180 -41L186 -32" opacity=".52"/><path d="M-186 34L-180 38L-174 40L-168 40L-162 38L-156 34L-150 29L-144 23L-138 15L-132 6L-126 -4L-120 -14L-114 -24L-108 -34L-102 -43L-96 -51L-90 -58L-84 -64L-78 -69L-72 -71L-66 -72L-60 -71L-54 -68L-48 -64L-42 -58L-36 -50L-30 -42L-24 -33L-18 -23L-12 -13L-6 -3L0 7L6 16L12 23L18 30L24 35L30 38L36 40L42 40L48 38L54 34L60 29L66 22L72 14L78 5L84 -5L90 -15L96 -25L102 -35L108 -44L114 -52L120 -59L126 -65L132 -69L138 -71L144 -72L150 -71L156 -68L162 -63L168 -57L174 -50L180 -41L186 -32" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 45L-180 48L-174 48L-168 46L-162 43L-156 38L-150 32L-144 24L-138 16L-132 6L-126 -4L-120 -14L-114 -24L-108 -33L-102 -42L-96 -49L-90 -55L-84 -60L-78 -63L-72 -64L-66 -63L-60 -61L-54 -57L-48 -51L-42 -44L-36 -36L-30 -27L-24 -17L-18 -7L-12 3L-6 13L0 22L6 30L12 37L18 42L24 46L30 48L36 48L42 46L48 43L54 38L60 31L66 24L72 15L78 5L84 -5L90 -15L96 -24L102 -34L108 -42L114 -50L120 -56L126 -60L132 -63L138 -64L144 -63L150 -61L156 -56L162 -51L168 -43L174 -35L180 -26L186 -16" opacity=".52"/><path d="M-186 45L-180 48L-174 48L-168 46L-162 43L-156 38L-150 32L-144 24L-138 16L-132 6L-126 -4L-120 -14L-114 -24L-108 -33L-102 -42L-96 -49L-90 -55L-84 -60L-78 -63L-72 -64L-66 -63L-60 -61L-54 -57L-48 -51L-42 -44L-36 -36L-30 -27L-24 -17L-18 -7L-12 3L-6 13L0 22L6 30L12 37L18 42L24 46L30 48L36 48L42 46L48 43L54 38L60 31L66 24L72 15L78 5L84 -5L90 -15L96 -24L102 -34L108 -42L114 -50L120 -56L126 -60L132 -63L138 -64L144 -63L150 -61L156 -56L162 -51L168 -43L174 -35L180 -26L186 -16" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 55L-180 56L-174 55L-168 52L-162 48L-156 42L-150 34L-144 26L-138 16L-132 7L-126 -3L-120 -13L-114 -23L-108 -32L-102 -39L-96 -46L-90 -51L-84 -54L-78 -56L-72 -56L-66 -54L-60 -50L-54 -45L-48 -38L-42 -30L-36 -21L-30 -11L-24 -1L-18 9L-12 19L-6 28L0 36L6 43L12 49L18 53L24 55L30 56L36 55L42 52L48 47L54 41L60 34L66 25L72 16L78 6L84 -4L90 -14L96 -24L102 -32L108 -40L114 -46L120 -51L126 -54L132 -56L138 -56L144 -53L150 -49L156 -44L162 -37L168 -29L174 -20L180 -10L186 0" opacity=".52"/><path d="M-186 55L-180 56L-174 55L-168 52L-162 48L-156 42L-150 34L-144 26L-138 16L-132 7L-126 -3L-120 -13L-114 -23L-108 -32L-102 -39L-96 -46L-90 -51L-84 -54L-78 -56L-72 -56L-66 -54L-60 -50L-54 -45L-48 -38L-42 -30L-36 -21L-30 -11L-24 -1L-18 9L-12 19L-6 28L0 36L6 43L12 49L18 53L24 55L30 56L36 55L42 52L48 47L54 41L60 34L66 25L72 16L78 6L84 -4L90 -14L96 -24L102 -32L108 -40L114 -46L120 -51L126 -54L132 -56L138 -56L144 -53L150 -49L156 -44L162 -37L168 -29L174 -20L180 -10L186 0" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 64L-180 63L-174 61L-168 57L-162 51L-156 44L-150 36L-144 27L-138 17L-132 7L-126 -3L-120 -13L-114 -22L-108 -30L-102 -37L-96 -42L-90 -46L-84 -48L-78 -48L-72 -46L-66 -43L-60 -38L-54 -31L-48 -24L-42 -15L-36 -5L-30 5L-24 15L-18 25L-12 34L-6 42L0 50L6 56L12 60L18 63L24 64L30 63L36 61L42 56L48 50L54 43L60 35L66 26L72 16L78 6L84 -4L90 -14L96 -23L102 -31L108 -37L114 -42L120 -46L126 -48L132 -48L138 -46L144 -42L150 -37L156 -31L162 -23L168 -14L174 -4L180 6L186 16" opacity=".52"/><path d="M-186 64L-180 63L-174 61L-168 57L-162 51L-156 44L-150 36L-144 27L-138 17L-132 7L-126 -3L-120 -13L-114 -22L-108 -30L-102 -37L-96 -42L-90 -46L-84 -48L-78 -48L-72 -46L-66 -43L-60 -38L-54 -31L-48 -24L-42 -15L-36 -5L-30 5L-24 15L-18 25L-12 34L-6 42L0 50L6 56L12 60L18 63L24 64L30 63L36 61L42 56L48 50L54 43L60 35L66 26L72 16L78 6L84 -4L90 -14L96 -23L102 -31L108 -37L114 -42L120 -46L126 -48L132 -48L138 -46L144 -42L150 -37L156 -31L162 -23L168 -14L174 -4L180 6L186 16" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 72L-180 70L-174 66L-168 60L-162 54L-156 46L-150 37L-144 27L-138 17L-132 7L-126 -3L-120 -12L-114 -20L-108 -27L-102 -33L-96 -37L-90 -39L-84 -40L-78 -39L-72 -36L-66 -31L-60 -25L-54 -17L-48 -9L-42 1L-36 10L-30 20L-24 30L-18 40L-12 49L-6 56L0 63L6 67L12 71L18 72L24 72L30 69L36 65L42 60L48 53L54 45L60 36L66 26L72 16L78 6L84 -4L90 -13L96 -21L102 -28L108 -33L114 -37L120 -40L126 -40L132 -39L138 -35L144 -31L150 -24L156 -17L162 -8L168 1L174 11L180 21L186 31" opacity=".52"/><path d="M-186 72L-180 70L-174 66L-168 60L-162 54L-156 46L-150 37L-144 27L-138 17L-132 7L-126 -3L-120 -12L-114 -20L-108 -27L-102 -33L-96 -37L-90 -39L-84 -40L-78 -39L-72 -36L-66 -31L-60 -25L-54 -17L-48 -9L-42 1L-36 10L-30 20L-24 30L-18 40L-12 49L-6 56L0 63L6 67L12 71L18 72L24 72L30 69L36 65L42 60L48 53L54 45L60 36L66 26L72 16L78 6L84 -4L90 -13L96 -21L102 -28L108 -33L114 -37L120 -40L126 -40L132 -39L138 -35L144 -31L150 -24L156 -17L162 -8L168 1L174 11L180 21L186 31" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 78L-180 75L-174 70L-168 63L-162 56L-156 47L-150 37L-144 27L-138 17L-132 7L-126 -2L-120 -10L-114 -18L-108 -24L-102 -28L-96 -31L-90 -32L-84 -31L-78 -29L-72 -24L-66 -18L-60 -11L-54 -3L-48 6L-42 16L-36 26L-30 36L-24 46L-18 55L-12 63L-6 69L0 74L6 78L12 80L18 80L24 78L30 74L36 69L42 63L48 55L54 46L60 36L66 26L72 16L78 6L84 -3L90 -11L96 -18L102 -24L108 -29L114 -31L120 -32L126 -31L132 -28L138 -24L144 -18L150 -10L156 -2L162 7L168 17L174 27L180 37L186 47" opacity=".52"/><path d="M-186 78L-180 75L-174 70L-168 63L-162 56L-156 47L-150 37L-144 27L-138 17L-132 7L-126 -2L-120 -10L-114 -18L-108 -24L-102 -28L-96 -31L-90 -32L-84 -31L-78 -29L-72 -24L-66 -18L-60 -11L-54 -3L-48 6L-42 16L-36 26L-30 36L-24 46L-18 55L-12 63L-6 69L0 74L6 78L12 80L18 80L24 78L30 74L36 69L42 63L48 55L54 46L60 36L66 26L72 16L78 6L84 -3L90 -11L96 -18L102 -24L108 -29L114 -31L120 -32L126 -31L132 -28L138 -24L144 -18L150 -10L156 -2L162 7L168 17L174 27L180 37L186 47" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 84L-180 79L-174 73L-168 65L-162 57L-156 47L-150 38L-144 27L-138 18L-132 8L-126 -1L-120 -8L-114 -15L-108 -19L-102 -23L-96 -24L-90 -24L-84 -21L-78 -17L-72 -12L-66 -5L-60 3L-54 12L-48 22L-42 32L-36 42L-30 52L-24 61L-18 69L-12 76L-6 81L0 85L6 88L12 88L18 87L24 83L30 79L36 72L42 65L48 56L54 46L60 37L66 26L72 17L78 7L84 -1L90 -9L96 -15L102 -20L108 -23L114 -24L120 -23L126 -21L132 -17L138 -11L144 -4L150 4L156 13L162 23L168 33L174 43L180 53L186 62" opacity=".52"/><path d="M-186 84L-180 79L-174 73L-168 65L-162 57L-156 47L-150 38L-144 27L-138 18L-132 8L-126 -1L-120 -8L-114 -15L-108 -19L-102 -23L-96 -24L-90 -24L-84 -21L-78 -17L-72 -12L-66 -5L-60 3L-54 12L-48 22L-42 32L-36 42L-30 52L-24 61L-18 69L-12 76L-6 81L0 85L6 88L12 88L18 87L24 83L30 79L36 72L42 65L48 56L54 46L60 37L66 26L72 17L78 7L84 -1L90 -9L96 -15L102 -20L108 -23L114 -24L120 -23L126 -21L132 -17L138 -11L144 -4L150 4L156 13L162 23L168 33L174 43L180 53L186 62" stroke-width="4" class="comet" stroke-dasharray="10 290"/></g></g><g transform="translate(859 147) rotate(8) scale(.81)"><g class="hover"><use href="#pilot"/></g></g></svg>
