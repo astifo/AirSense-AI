@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="310" viewBox="0 0 1080 310">
+<title>{{name}} · Astifo</title>
+
+<defs>
+ <linearGradient id="enamel" x2=".3" y2="1">
+  <stop stop-color="#fff"/><stop offset=".38" stop-color="#e8ddff"/>
+  <stop offset=".76" stop-color="#9468ff"/><stop offset="1" stop-color="#432694"/>
+ </linearGradient>
+ <linearGradient id="glass" x2=".25" y2="1">
+  <stop stop-color="#6758ac"/><stop offset=".43" stop-color="#191238"/><stop offset="1" stop-color="#05091e"/>
+ </linearGradient>
+ <linearGradient id="gold" x2=".2" y2="1">
+  <stop stop-color="#fff59a"/><stop offset=".55" stop-color="#ffc049"/><stop offset="1" stop-color="#e76863"/>
+ </linearGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+ <g id="pilot" stroke-linejoin="round">
+  <path d="M-22 82Q-15 124 -6 130L1 105L9 137L25 79" fill="#49e8ff" class="spark"/>
+  <path d="M-8 85L1 116 13 81" fill="#fff"/>
+  <path d="M-48 45Q-42 101 0 98T48 45" fill="url(#enamel)" stroke="#251957" stroke-width="4"/>
+  <path d="M-16 71L0 80 16 71" stroke="#462696" stroke-width="6" fill="none"/>
+  <path d="M12 44Q70 42 91 15L83 36 120 32Q89 65 31 59" fill="url(#gold)"/>
+  <path d="M-46 39Q0 63 47 38L40 61Q1 78 -44 59Z" fill="url(#gold)"/>
+  <g id="ear">
+   <path d="M-77 -24L-86 -104Q-86 -115 -73 -107L-16 -66" fill="url(#enamel)" stroke="#311868" stroke-width="4"/>
+   <path d="M-68 -48L-75 -93 -40 -65" fill="#281c55"/>
+   <path d="M-67 -66L-69 -81 -53 -69" fill="#57ffec"/>
+  </g>
+  <use href="#ear" transform="scale(-1 1)"/>
+  <rect x="-99" y="-36" width="198" height="59" rx="22" fill="url(#gold)" stroke="#32185e" stroke-width="5"/>
+  <rect x="-87" y="-79" width="174" height="137" rx="63" fill="url(#enamel)" stroke="#513798" stroke-width="3"/>
+  <path d="M-61 -61Q-29 -83 29 -71" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <rect x="-76" y="-55" width="152" height="100" rx="47" fill="url(#glass)" stroke="#372864" stroke-width="4"/>
+  <path d="M-63 -27Q-46 -60 38 -46Q-20 -46 -63 -27" fill="#b6a1ff"/>
+  <g fill="#63fff3" class="blink">
+   <rect id="eye" x="-44" y="-21" width="19" height="37" rx="9"/>
+   <use href="#eye" transform="translate(64)"/>
+   <g filter="url(#glow)"><use href="#eye"/><use href="#eye" transform="translate(64)"/></g>
+  </g>
+  <path d="M-12 12Q-6 20 0 12Q6 20 12 12" fill="none" stroke="#70fdeb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-61 14h11M50 14h11" stroke="#ff91cb" stroke-width="5" stroke-linecap="round"/>
+  <g fill="url(#enamel)" stroke="#332368" stroke-width="3">
+   <ellipse cx="-61" cy="69" rx="17" ry="23" transform="rotate(30 -61 69)"/>
+   <ellipse cx="61" cy="69" rx="17" ry="23" transform="rotate(-30 61 69)"/>
+  </g>
+ </g>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .hover{animation:flight 5s ease-in-out infinite}
+ .blink{animation:blink 4s infinite}
+ .spark{animation:pulse 1.3s ease-in-out infinite alternate}
+ .comet{animation:shoot 4s linear infinite}
+ .halo{animation:glow 3s ease-in-out infinite alternate}
+ .scene{animation:drift 7s ease-in-out infinite}
+ .star{animation:twinkle 2.8s ease-in-out infinite alternate}
+ .bars path{transform-box:fill-box;transform-origin:center;animation:beat 1s ease-in-out infinite alternate}
+ .rings ellipse{animation:turn 6s ease-in-out infinite alternate}
+ .tiles rect{animation:pulse 1.8s ease-in-out infinite alternate}
+ .radar circle,.nodes circle{animation:twinkle 1.7s ease-in-out infinite alternate}
+ @keyframes flight{0%,100%{transform:translate(0,5px)}32%{transform:translate(9px,-16px) rotate(-7deg)}70%{transform:translate(-7px,-5px) rotate(4deg)}}
+ @keyframes drift{50%{transform:translate(-6px,7px) rotate(-4deg)}}
+ @keyframes turn{to{rotate:38deg}}
+ @keyframes beat{to{transform:scaleY(.27)}}
+ @keyframes twinkle{from{opacity:.14}to{opacity:1}}
+ @keyframes glow{from{opacity:.22}to{opacity:.84}}
+ @keyframes shoot{to{stroke-dashoffset:-600}}
+ @keyframes pulse{to{opacity:.34}}
+ @keyframes blink{0%,44%,50%,100%{transform:scaleY(1)}47%{transform:scaleY(.08)}}
+}
+</style>
+
+<defs>
+ <radialGradient id="bg" cx=".81" cy=".56" r=".76"><stop stop-color="#602c98"/><stop offset=".47" stop-color="#2a1351"/><stop offset="1" stop-color="#0c0821"/></radialGradient>
+ <linearGradient id="tone"><stop stop-color="#fff"/><stop offset="1" stop-color="#ceb1ff"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#b074ff"/><stop offset="1" stop-color="#a35cf9" stop-opacity="0"/></radialGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#c4a6ff" opacity=".26"/></pattern>
+</defs>
+<rect width="1080" height="310" rx="22" fill="url(#bg)"/>
+<ellipse class="halo" cx="859" cy="154" rx="195" ry="151" opacity=".5" fill="url(#aura)"/><rect x="646" width="426" height="310" fill="url(#grid)"/>
+<g font-family="Consolas,monospace" font-size="20" font-weight="bold" letter-spacing="2">
+<text x="46" y="253" fill="#ff8c9d" letter-spacing="1">0ff5cr!pt</text>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="40" y="142" font-style="italic" font-weight="900" font-size="87" letter-spacing="-3" fill="url(#tone)">{{name}}</text>
+<text x="45" y="197" font-size="29" fill="#efe8ff">{{subtitle}}</text>
+</g>
+<circle class="star" cx="680" cy="22" r="1.0" style="animation-delay:-0.00s" fill="#f7e6ff"/><circle class="star" cx="777" cy="75" r="1.48" style="animation-delay:-0.37s" fill="#f7e6ff"/><circle class="star" cx="874" cy="128" r="1.96" style="animation-delay:-0.74s" fill="#f7e6ff"/><circle class="star" cx="971" cy="181" r="1.0" style="animation-delay:-1.11s" fill="#f7e6ff"/><circle class="star" cx="703" cy="234" r="1.48" style="animation-delay:-1.48s" fill="#f7e6ff"/><circle class="star" cx="800" cy="25" r="1.96" style="animation-delay:-1.85s" fill="#f7e6ff"/><circle class="star" cx="897" cy="78" r="1.0" style="animation-delay:-2.22s" fill="#f7e6ff"/><circle class="star" cx="994" cy="131" r="1.48" style="animation-delay:-2.59s" fill="#f7e6ff"/><circle class="star" cx="726" cy="184" r="1.96" style="animation-delay:-2.96s" fill="#f7e6ff"/><circle class="star" cx="823" cy="237" r="1.0" style="animation-delay:-3.33s" fill="#f7e6ff"/><circle class="star" cx="920" cy="28" r="1.48" style="animation-delay:-3.70s" fill="#f7e6ff"/><circle class="star" cx="1017" cy="81" r="1.96" style="animation-delay:-4.07s" fill="#f7e6ff"/><circle class="star" cx="749" cy="134" r="1.0" style="animation-delay:-4.44s" fill="#f7e6ff"/><circle class="star" cx="846" cy="187" r="1.48" style="animation-delay:-4.81s" fill="#f7e6ff"/><circle class="star" cx="943" cy="240" r="1.96" style="animation-delay:-5.18s" fill="#f7e6ff"/><circle class="star" cx="1040" cy="31" r="1.0" style="animation-delay:-5.55s" fill="#f7e6ff"/><circle class="star" cx="772" cy="84" r="1.48" style="animation-delay:-5.92s" fill="#f7e6ff"/><g transform="translate(859 150)" fill="none" stroke="#6effdd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g class="scene nodes">
+<path d="M-175 22L-94 -108" opacity=".52"/><path d="M-175 22L-94 -108" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-175 22L54 -112" opacity=".52"/><path d="M-175 22L54 -112" stroke-width="4" class="comet" stroke-dasharray="10 290"/><circle style="animation-delay:-0.0s" cx="-175" cy="22" r="7" fill="#6effdd"/><path d="M-94 -108L54 -112" opacity=".52"/><path d="M-94 -108L54 -112" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-94 -108L173 -17" opacity=".52"/><path d="M-94 -108L173 -17" stroke-width="4" class="comet" stroke-dasharray="10 290"/><circle style="animation-delay:-0.63s" cx="-94" cy="-108" r="7" fill="#6effdd"/><path d="M54 -112L173 -17" opacity=".52"/><path d="M54 -112L173 -17" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M54 -112L114 103" opacity=".52"/><path d="M54 -112L114 103" stroke-width="4" class="comet" stroke-dasharray="10 290"/><circle style="animation-delay:-1.26s" cx="54" cy="-112" r="7" fill="#6effdd"/><path d="M173 -17L114 103" opacity=".52"/><path d="M173 -17L114 103" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M173 -17L-65 120" opacity=".52"/><path d="M173 -17L-65 120" stroke-width="4" class="comet" stroke-dasharray="10 290"/><circle style="animation-delay:-1.8900000000000001s" cx="173" cy="-17" r="7" fill="#6effdd"/><path d="M114 103L-65 120" opacity=".52"/><path d="M114 103L-65 120" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M114 103L-130 78" opacity=".52"/><path d="M114 103L-130 78" stroke-width="4" class="comet" stroke-dasharray="10 290"/><circle style="animation-delay:-2.52s" cx="114" cy="103" r="7" fill="#6effdd"/><path d="M-65 120L-130 78" opacity=".52"/><path d="M-65 120L-130 78" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-65 120L-175 22" opacity=".52"/><path d="M-65 120L-175 22" stroke-width="4" class="comet" stroke-dasharray="10 290"/><circle style="animation-delay:-3.15s" cx="-65" cy="120" r="7" fill="#6effdd"/><path d="M-130 78L-175 22" opacity=".52"/><path d="M-130 78L-175 22" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-130 78L-94 -108" opacity=".52"/><path d="M-130 78L-94 -108" stroke-width="4" class="comet" stroke-dasharray="10 290"/><circle style="animation-delay:-3.7800000000000002s" cx="-130" cy="78" r="7" fill="#6effdd"/></g></g><g transform="translate(859 147) rotate(8) scale(.81)"><g class="hover"><use href="#pilot"/></g></g></svg>

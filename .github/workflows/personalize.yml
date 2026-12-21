@@ -1,0 +1,91 @@
+name: Personalize Astifo project
+on:
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: Validate the banner without committing changes
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: personalize-project
+  cancel-in-progress: false
+jobs:
+  personalize:
+    if: github.repository_owner == 'astifo' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: ${{ !inputs.preview }}
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Refresh project identity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          DESCRIPTION="$(gh api "repos/$GITHUB_REPOSITORY" --jq '.description // ""')"
+          export DESCRIPTION
+          python3 -I - <<'PY'
+          from pathlib import Path
+          from html import escape
+          import os, re, textwrap
+          from xml.etree import ElementTree
+
+          name = os.environ['GITHUB_REPOSITORY'].split('/')[1]
+          if not re.fullmatch(r'[a-zA-Z0-9_.-]{1,100}', name):
+              raise ValueError('Unexpected repository name')
+          desc = ' '.join(os.environ.get('DESCRIPTION','').split())
+          base = Path('.github/astifo')
+          banner = base/'banner.svg'
+          for path in (banner, base/'design.svg'):
+              if path.resolve() != path.absolute():
+                  raise ValueError('Unexpected symlink')
+          svg = (base/'design.svg').read_text(encoding='utf8')
+          topic = re.sub('[^a-z0-9]+',' ', re.sub(r'([a-z])([A-Z])', r'\1 \2', name+' '+desc).lower())
+          styles = {
+              'radar': 'security cyber malware defense forensic forensics threat vulnerability scan scanner pentest firewall monitoring audit ctf',
+              'nodes': 'ai ml graph neural learning model llm intelligence vision prediction',
+              'bars': 'data metrics analytics audio music sound sensor finance telemetry signal dashboard',
+              'tiles': 'web website frontend app react design portfolio ui css game',
+          }
+          style = next((s for s,keywords in styles.items() if set(topic.split()) & set(keywords.split())), 'orbit')
+          scenes = {
+              'radar': '<g stroke="#66ffe4"><circle r="129" opacity=".5"/><circle r="103" stroke-dasharray="2 9"/><g class="sweep"><path fill="#65fff0" opacity=".17" d="M0 0 L132 0 A132 132 0 0 0 66 -114Z"/><path d="M0 0H132" stroke-width="3"/></g><circle cx="-96" cy="-66" r="6" fill="#ffab6e"/><circle cx="102" cy="49" r="5" fill="#ffab6e"/></g>',
+              'bars': ''.join(f'<path d="M{x} -{h}V{h}" stroke="{c}" stroke-width="7" style="animation-delay:-{i*.17:.2f}s"/>' for i,x in enumerate(range(-180,181,15)) for h in [30+(i*37)%99] for c in ['#ffbd65' if i%3==0 else '#66ffef']),
+              'tiles': ''.join(f'<rect x="{x}" y="{y}" width="31" height="31" rx="7" fill="#c192ff" fill-opacity=".28" style="animation-delay:-{(x+y)%17/10}s"/>' for x in range(-169,147,45) for y in range(-126,110,45) if abs(x)>72 or abs(y)>78),
+              'orbit': ''.join(f'<g transform="rotate({a})"><ellipse rx="174" ry="73" opacity=".4"/><ellipse rx="174" ry="73" stroke="{c}" class="comet" stroke-width="6" stroke-dasharray="14 780"/></g>' for a,c in [(28,'#ffca71'),(-28,'#72fff2')])
+          }
+          if style != 'nodes':
+              start = svg.index('<g class="scene nodes">')
+              end = svg.index('</g><g transform="translate(859 147)',start)
+              svg = svg[:start]+f'<g class="scene {style}">'+scenes[style]+'</g>'+svg[end:]
+          svg = svg.replace(' .hover{',' .sweep{animation:spin 4s linear infinite} @keyframes spin{to{transform:rotate(360deg)}} .hover{')
+          svg = svg.replace('{{name}}',name)
+          if len(name)>11:
+              svg=svg.replace('font-size="87"', 'font-size="76" textLength="595" lengthAdjust="spacingAndGlyphs"')
+          if len(name)>26:
+              svg=svg.replace('>'+name+'</text>', '>'+name[:23]+'…</text>')
+          lines=textwrap.wrap(desc or 'Built by Astifo',width=45,max_lines=2,placeholder='…')
+          label=''.join(f'<text x="45" y="{186+i*30}" font-size="24" fill="#efe8ff"'+(' textLength="590" lengthAdjust="spacingAndGlyphs"' if len(line)>39 or not line.isascii() else '')+'>'+escape(line)+'</text>' for i,line in enumerate(lines))
+          svg=re.sub(r'<text [^>]+>{{subtitle}}</text>',lambda m:label,svg).replace('</title>','</title><desc>'+escape(desc)+'</desc>',1)
+          ElementTree.fromstring(svg)
+          banner.write_text(svg,encoding='utf8')
+          if not name in svg or not svg.startswith('<svg'):
+              raise ValueError('Unexpected banner')
+          print('Verified project name and SVG structure')
+          PY
+      - name: Publish banner
+        if: inputs.preview == false
+        run: |
+          set -eu
+          git add -- .github/astifo/banner.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Astifo banner'
+          git push origin HEAD

@@ -13,3 +13,10 @@ id_ed25519
 *.tfstate*
 credentials.json
 .aws/
+
+# Local development and journal files
+/reference/
+__pycache__/
+node_modules/
+.venv/
+/Astifo_archive/
