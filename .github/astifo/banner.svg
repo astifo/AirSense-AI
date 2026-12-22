@@ -31,13 +31,6 @@
   <path d="M-61 -61Q-29 -83 29 -71" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
   <rect x="-76" y="-55" width="152" height="100" rx="47" fill="url(#glass)" stroke="#372864" stroke-width="4"/>
   <path d="M-63 -27Q-46 -60 38 -46Q-20 -46 -63 -27" fill="#b6a1ff"/>
-  <g fill="#63fff3" class="blink">
-   <rect id="eye" x="-44" y="-21" width="19" height="37" rx="9"/>
-   <use href="#eye" transform="translate(64)"/>
-   <g filter="url(#glow)"><use href="#eye"/><use href="#eye" transform="translate(64)"/></g>
-  </g>
-  <path d="M-12 12Q-6 20 0 12Q6 20 12 12" fill="none" stroke="#70fdeb" stroke-width="4" stroke-linecap="round"/>
-  <path d="M-61 14h11M50 14h11" stroke="#ff91cb" stroke-width="5" stroke-linecap="round"/>
   <g fill="url(#enamel)" stroke="#332368" stroke-width="3">
    <ellipse cx="-61" cy="69" rx="17" ry="23" transform="rotate(30 -61 69)"/>
    <ellipse cx="61" cy="69" rx="17" ry="23" transform="rotate(-30 61 69)"/>
@@ -84,4 +77,495 @@
 <text x="45" y="197" font-size="29" fill="#efe8ff">Cygnix’26</text>
 </g>
 <circle class="star" cx="680" cy="22" r="1.0" style="animation-delay:-0.00s" fill="#f7e6ff"/><circle class="star" cx="777" cy="75" r="1.48" style="animation-delay:-0.37s" fill="#f7e6ff"/><circle class="star" cx="874" cy="128" r="1.96" style="animation-delay:-0.74s" fill="#f7e6ff"/><circle class="star" cx="971" cy="181" r="1.0" style="animation-delay:-1.11s" fill="#f7e6ff"/><circle class="star" cx="703" cy="234" r="1.48" style="animation-delay:-1.48s" fill="#f7e6ff"/><circle class="star" cx="800" cy="25" r="1.96" style="animation-delay:-1.85s" fill="#f7e6ff"/><circle class="star" cx="897" cy="78" r="1.0" style="animation-delay:-2.22s" fill="#f7e6ff"/><circle class="star" cx="994" cy="131" r="1.48" style="animation-delay:-2.59s" fill="#f7e6ff"/><circle class="star" cx="726" cy="184" r="1.96" style="animation-delay:-2.96s" fill="#f7e6ff"/><circle class="star" cx="823" cy="237" r="1.0" style="animation-delay:-3.33s" fill="#f7e6ff"/><circle class="star" cx="920" cy="28" r="1.48" style="animation-delay:-3.70s" fill="#f7e6ff"/><circle class="star" cx="1017" cy="81" r="1.96" style="animation-delay:-4.07s" fill="#f7e6ff"/><circle class="star" cx="749" cy="134" r="1.0" style="animation-delay:-4.44s" fill="#f7e6ff"/><circle class="star" cx="846" cy="187" r="1.48" style="animation-delay:-4.81s" fill="#f7e6ff"/><circle class="star" cx="943" cy="240" r="1.96" style="animation-delay:-5.18s" fill="#f7e6ff"/><circle class="star" cx="1040" cy="31" r="1.0" style="animation-delay:-5.55s" fill="#f7e6ff"/><circle class="star" cx="772" cy="84" r="1.48" style="animation-delay:-5.92s" fill="#f7e6ff"/><g transform="translate(859 150)" fill="none" stroke="#70e9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g class="scene trace">
-<path d="M-186 -4L-180 3L-174 9L-168 13L-162 15L-156 16L-150 15L-144 12L-138 7L-132 1L-126 -7L-120 -15L-114 -25L-108 -34L-102 -45L-96 -54L-90 -64L-84 -73L-78 -80L-72 -87L-66 -91L-60 -95L-54 -96L-48 -96L-42 -93L-36 -89L-30 -84L-24 -77L-18 -69L-12 -60L-6 -50L0 -40L6 -30L12 -20L18 -11L24 -3L30 4L36 9L42 13L48 16L54 16L60 15L66 11L72 7L78 0L84 -7L90 -16L96 -26L102 -35L108 -46L114 -55L120 -65L126 -73L132 -81L138 -87L144 -92L150 -95L156 -96L162 -95L168 -93L174 -89L180 -83L186 -76" opacity=".52"/><path d="M-186 -4L-180 3L-174 9L-168 13L-162 15L-156 16L-150 15L-144 12L-138 7L-132 1L-126 -7L-120 -15L-114 -25L-108 -34L-102 -45L-96 -54L-90 -64L-84 -73L-78 -80L-72 -87L-66 -91L-60 -95L-54 -96L-48 -96L-42 -93L-36 -89L-30 -84L-24 -77L-18 -69L-12 -60L-6 -50L0 -40L6 -30L12 -20L18 -11L24 -3L30 4L36 9L42 13L48 16L54 16L60 15L66 11L72 7L78 0L84 -7L90 -16L96 -26L102 -35L108 -46L114 -55L120 -65L126 -73L132 -81L138 -87L144 -92L150 -95L156 -96L162 -95L168 -93L174 -89L180 -83L186 -76" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 10L-180 16L-174 20L-168 23L-162 24L-156 23L-150 21L-144 16L-138 10L-132 3L-126 -5L-120 -14L-114 -24L-108 -34L-102 -44L-96 -54L-90 -63L-84 -71L-78 -77L-72 -82L-66 -86L-60 -88L-54 -88L-48 -86L-42 -82L-36 -77L-30 -71L-24 -63L-18 -54L-12 -44L-6 -34L0 -24L6 -14L12 -5L18 3L24 10L30 16L36 21L42 23L48 24L54 23L60 20L66 16L72 10L78 2L84 -6L90 -15L96 -25L102 -35L108 -45L114 -55L120 -64L126 -71L132 -78L138 -83L144 -86L150 -88L156 -88L162 -86L168 -82L174 -77L180 -70L186 -62" opacity=".52"/><path d="M-186 10L-180 16L-174 20L-168 23L-162 24L-156 23L-150 21L-144 16L-138 10L-132 3L-126 -5L-120 -14L-114 -24L-108 -34L-102 -44L-96 -54L-90 -63L-84 -71L-78 -77L-72 -82L-66 -86L-60 -88L-54 -88L-48 -86L-42 -82L-36 -77L-30 -71L-24 -63L-18 -54L-12 -44L-6 -34L0 -24L6 -14L12 -5L18 3L24 10L30 16L36 21L42 23L48 24L54 23L60 20L66 16L72 10L78 2L84 -6L90 -15L96 -25L102 -35L108 -45L114 -55L120 -64L126 -71L132 -78L138 -83L144 -86L150 -88L156 -88L162 -86L168 -82L174 -77L180 -70L186 -62" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 23L-180 27L-174 31L-168 32L-162 32L-156 29L-150 25L-144 20L-138 13L-132 5L-126 -4L-120 -14L-114 -24L-108 -34L-102 -44L-96 -53L-90 -61L-84 -68L-78 -73L-72 -77L-66 -80L-60 -80L-54 -79L-48 -75L-42 -71L-36 -64L-30 -57L-24 -48L-18 -38L-12 -28L-6 -18L0 -9L6 1L12 9L18 17L24 23L30 28L36 31L42 32L48 31L54 29L60 25L66 19L72 12L78 4L84 -5L90 -15L96 -25L102 -35L108 -45L114 -54L120 -62L126 -68L132 -74L138 -78L144 -80L150 -80L156 -78L162 -75L168 -70L174 -64L180 -56L186 -47" opacity=".52"/><path d="M-186 23L-180 27L-174 31L-168 32L-162 32L-156 29L-150 25L-144 20L-138 13L-132 5L-126 -4L-120 -14L-114 -24L-108 -34L-102 -44L-96 -53L-90 -61L-84 -68L-78 -73L-72 -77L-66 -80L-60 -80L-54 -79L-48 -75L-42 -71L-36 -64L-30 -57L-24 -48L-18 -38L-12 -28L-6 -18L0 -9L6 1L12 9L18 17L24 23L30 28L36 31L42 32L48 31L54 29L60 25L66 19L72 12L78 4L84 -5L90 -15L96 -25L102 -35L108 -45L114 -54L120 -62L126 -68L132 -74L138 -78L144 -80L150 -80L156 -78L162 -75L168 -70L174 -64L180 -56L186 -47" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 34L-180 38L-174 40L-168 40L-162 38L-156 34L-150 29L-144 23L-138 15L-132 6L-126 -4L-120 -14L-114 -24L-108 -34L-102 -43L-96 -51L-90 -58L-84 -64L-78 -69L-72 -71L-66 -72L-60 -71L-54 -68L-48 -64L-42 -58L-36 -50L-30 -42L-24 -33L-18 -23L-12 -13L-6 -3L0 7L6 16L12 23L18 30L24 35L30 38L36 40L42 40L48 38L54 34L60 29L66 22L72 14L78 5L84 -5L90 -15L96 -25L102 -35L108 -44L114 -52L120 -59L126 -65L132 -69L138 -71L144 -72L150 -71L156 -68L162 -63L168 -57L174 -50L180 -41L186 -32" opacity=".52"/><path d="M-186 34L-180 38L-174 40L-168 40L-162 38L-156 34L-150 29L-144 23L-138 15L-132 6L-126 -4L-120 -14L-114 -24L-108 -34L-102 -43L-96 -51L-90 -58L-84 -64L-78 -69L-72 -71L-66 -72L-60 -71L-54 -68L-48 -64L-42 -58L-36 -50L-30 -42L-24 -33L-18 -23L-12 -13L-6 -3L0 7L6 16L12 23L18 30L24 35L30 38L36 40L42 40L48 38L54 34L60 29L66 22L72 14L78 5L84 -5L90 -15L96 -25L102 -35L108 -44L114 -52L120 -59L126 -65L132 -69L138 -71L144 -72L150 -71L156 -68L162 -63L168 -57L174 -50L180 -41L186 -32" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 45L-180 48L-174 48L-168 46L-162 43L-156 38L-150 32L-144 24L-138 16L-132 6L-126 -4L-120 -14L-114 -24L-108 -33L-102 -42L-96 -49L-90 -55L-84 -60L-78 -63L-72 -64L-66 -63L-60 -61L-54 -57L-48 -51L-42 -44L-36 -36L-30 -27L-24 -17L-18 -7L-12 3L-6 13L0 22L6 30L12 37L18 42L24 46L30 48L36 48L42 46L48 43L54 38L60 31L66 24L72 15L78 5L84 -5L90 -15L96 -24L102 -34L108 -42L114 -50L120 -56L126 -60L132 -63L138 -64L144 -63L150 -61L156 -56L162 -51L168 -43L174 -35L180 -26L186 -16" opacity=".52"/><path d="M-186 45L-180 48L-174 48L-168 46L-162 43L-156 38L-150 32L-144 24L-138 16L-132 6L-126 -4L-120 -14L-114 -24L-108 -33L-102 -42L-96 -49L-90 -55L-84 -60L-78 -63L-72 -64L-66 -63L-60 -61L-54 -57L-48 -51L-42 -44L-36 -36L-30 -27L-24 -17L-18 -7L-12 3L-6 13L0 22L6 30L12 37L18 42L24 46L30 48L36 48L42 46L48 43L54 38L60 31L66 24L72 15L78 5L84 -5L90 -15L96 -24L102 -34L108 -42L114 -50L120 -56L126 -60L132 -63L138 -64L144 -63L150 -61L156 -56L162 -51L168 -43L174 -35L180 -26L186 -16" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 55L-180 56L-174 55L-168 52L-162 48L-156 42L-150 34L-144 26L-138 16L-132 7L-126 -3L-120 -13L-114 -23L-108 -32L-102 -39L-96 -46L-90 -51L-84 -54L-78 -56L-72 -56L-66 -54L-60 -50L-54 -45L-48 -38L-42 -30L-36 -21L-30 -11L-24 -1L-18 9L-12 19L-6 28L0 36L6 43L12 49L18 53L24 55L30 56L36 55L42 52L48 47L54 41L60 34L66 25L72 16L78 6L84 -4L90 -14L96 -24L102 -32L108 -40L114 -46L120 -51L126 -54L132 -56L138 -56L144 -53L150 -49L156 -44L162 -37L168 -29L174 -20L180 -10L186 0" opacity=".52"/><path d="M-186 55L-180 56L-174 55L-168 52L-162 48L-156 42L-150 34L-144 26L-138 16L-132 7L-126 -3L-120 -13L-114 -23L-108 -32L-102 -39L-96 -46L-90 -51L-84 -54L-78 -56L-72 -56L-66 -54L-60 -50L-54 -45L-48 -38L-42 -30L-36 -21L-30 -11L-24 -1L-18 9L-12 19L-6 28L0 36L6 43L12 49L18 53L24 55L30 56L36 55L42 52L48 47L54 41L60 34L66 25L72 16L78 6L84 -4L90 -14L96 -24L102 -32L108 -40L114 -46L120 -51L126 -54L132 -56L138 -56L144 -53L150 -49L156 -44L162 -37L168 -29L174 -20L180 -10L186 0" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 64L-180 63L-174 61L-168 57L-162 51L-156 44L-150 36L-144 27L-138 17L-132 7L-126 -3L-120 -13L-114 -22L-108 -30L-102 -37L-96 -42L-90 -46L-84 -48L-78 -48L-72 -46L-66 -43L-60 -38L-54 -31L-48 -24L-42 -15L-36 -5L-30 5L-24 15L-18 25L-12 34L-6 42L0 50L6 56L12 60L18 63L24 64L30 63L36 61L42 56L48 50L54 43L60 35L66 26L72 16L78 6L84 -4L90 -14L96 -23L102 -31L108 -37L114 -42L120 -46L126 -48L132 -48L138 -46L144 -42L150 -37L156 -31L162 -23L168 -14L174 -4L180 6L186 16" opacity=".52"/><path d="M-186 64L-180 63L-174 61L-168 57L-162 51L-156 44L-150 36L-144 27L-138 17L-132 7L-126 -3L-120 -13L-114 -22L-108 -30L-102 -37L-96 -42L-90 -46L-84 -48L-78 -48L-72 -46L-66 -43L-60 -38L-54 -31L-48 -24L-42 -15L-36 -5L-30 5L-24 15L-18 25L-12 34L-6 42L0 50L6 56L12 60L18 63L24 64L30 63L36 61L42 56L48 50L54 43L60 35L66 26L72 16L78 6L84 -4L90 -14L96 -23L102 -31L108 -37L114 -42L120 -46L126 -48L132 -48L138 -46L144 -42L150 -37L156 -31L162 -23L168 -14L174 -4L180 6L186 16" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 72L-180 70L-174 66L-168 60L-162 54L-156 46L-150 37L-144 27L-138 17L-132 7L-126 -3L-120 -12L-114 -20L-108 -27L-102 -33L-96 -37L-90 -39L-84 -40L-78 -39L-72 -36L-66 -31L-60 -25L-54 -17L-48 -9L-42 1L-36 10L-30 20L-24 30L-18 40L-12 49L-6 56L0 63L6 67L12 71L18 72L24 72L30 69L36 65L42 60L48 53L54 45L60 36L66 26L72 16L78 6L84 -4L90 -13L96 -21L102 -28L108 -33L114 -37L120 -40L126 -40L132 -39L138 -35L144 -31L150 -24L156 -17L162 -8L168 1L174 11L180 21L186 31" opacity=".52"/><path d="M-186 72L-180 70L-174 66L-168 60L-162 54L-156 46L-150 37L-144 27L-138 17L-132 7L-126 -3L-120 -12L-114 -20L-108 -27L-102 -33L-96 -37L-90 -39L-84 -40L-78 -39L-72 -36L-66 -31L-60 -25L-54 -17L-48 -9L-42 1L-36 10L-30 20L-24 30L-18 40L-12 49L-6 56L0 63L6 67L12 71L18 72L24 72L30 69L36 65L42 60L48 53L54 45L60 36L66 26L72 16L78 6L84 -4L90 -13L96 -21L102 -28L108 -33L114 -37L120 -40L126 -40L132 -39L138 -35L144 -31L150 -24L156 -17L162 -8L168 1L174 11L180 21L186 31" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 78L-180 75L-174 70L-168 63L-162 56L-156 47L-150 37L-144 27L-138 17L-132 7L-126 -2L-120 -10L-114 -18L-108 -24L-102 -28L-96 -31L-90 -32L-84 -31L-78 -29L-72 -24L-66 -18L-60 -11L-54 -3L-48 6L-42 16L-36 26L-30 36L-24 46L-18 55L-12 63L-6 69L0 74L6 78L12 80L18 80L24 78L30 74L36 69L42 63L48 55L54 46L60 36L66 26L72 16L78 6L84 -3L90 -11L96 -18L102 -24L108 -29L114 -31L120 -32L126 -31L132 -28L138 -24L144 -18L150 -10L156 -2L162 7L168 17L174 27L180 37L186 47" opacity=".52"/><path d="M-186 78L-180 75L-174 70L-168 63L-162 56L-156 47L-150 37L-144 27L-138 17L-132 7L-126 -2L-120 -10L-114 -18L-108 -24L-102 -28L-96 -31L-90 -32L-84 -31L-78 -29L-72 -24L-66 -18L-60 -11L-54 -3L-48 6L-42 16L-36 26L-30 36L-24 46L-18 55L-12 63L-6 69L0 74L6 78L12 80L18 80L24 78L30 74L36 69L42 63L48 55L54 46L60 36L66 26L72 16L78 6L84 -3L90 -11L96 -18L102 -24L108 -29L114 -31L120 -32L126 -31L132 -28L138 -24L144 -18L150 -10L156 -2L162 7L168 17L174 27L180 37L186 47" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 84L-180 79L-174 73L-168 65L-162 57L-156 47L-150 38L-144 27L-138 18L-132 8L-126 -1L-120 -8L-114 -15L-108 -19L-102 -23L-96 -24L-90 -24L-84 -21L-78 -17L-72 -12L-66 -5L-60 3L-54 12L-48 22L-42 32L-36 42L-30 52L-24 61L-18 69L-12 76L-6 81L0 85L6 88L12 88L18 87L24 83L30 79L36 72L42 65L48 56L54 46L60 37L66 26L72 17L78 7L84 -1L90 -9L96 -15L102 -20L108 -23L114 -24L120 -23L126 -21L132 -17L138 -11L144 -4L150 4L156 13L162 23L168 33L174 43L180 53L186 62" opacity=".52"/><path d="M-186 84L-180 79L-174 73L-168 65L-162 57L-156 47L-150 38L-144 27L-138 18L-132 8L-126 -1L-120 -8L-114 -15L-108 -19L-102 -23L-96 -24L-90 -24L-84 -21L-78 -17L-72 -12L-66 -5L-60 3L-54 12L-48 22L-42 32L-36 42L-30 52L-24 61L-18 69L-12 76L-6 81L0 85L6 88L12 88L18 87L24 83L30 79L36 72L42 65L48 56L54 46L60 37L66 26L72 17L78 7L84 -1L90 -9L96 -15L102 -20L108 -23L114 -24L120 -23L126 -21L132 -17L138 -11L144 -4L150 4L156 13L162 23L168 33L174 43L180 53L186 62" stroke-width="4" class="comet" stroke-dasharray="10 290"/></g></g><g transform="translate(859 147) rotate(8) scale(.81)"><g class="hover"><use href="#pilot"/></g></g></svg>
+<path d="M-186 -4L-180 3L-174 9L-168 13L-162 15L-156 16L-150 15L-144 12L-138 7L-132 1L-126 -7L-120 -15L-114 -25L-108 -34L-102 -45L-96 -54L-90 -64L-84 -73L-78 -80L-72 -87L-66 -91L-60 -95L-54 -96L-48 -96L-42 -93L-36 -89L-30 -84L-24 -77L-18 -69L-12 -60L-6 -50L0 -40L6 -30L12 -20L18 -11L24 -3L30 4L36 9L42 13L48 16L54 16L60 15L66 11L72 7L78 0L84 -7L90 -16L96 -26L102 -35L108 -46L114 -55L120 -65L126 -73L132 -81L138 -87L144 -92L150 -95L156 -96L162 -95L168 -93L174 -89L180 -83L186 -76" opacity=".52"/><path d="M-186 -4L-180 3L-174 9L-168 13L-162 15L-156 16L-150 15L-144 12L-138 7L-132 1L-126 -7L-120 -15L-114 -25L-108 -34L-102 -45L-96 -54L-90 -64L-84 -73L-78 -80L-72 -87L-66 -91L-60 -95L-54 -96L-48 -96L-42 -93L-36 -89L-30 -84L-24 -77L-18 -69L-12 -60L-6 -50L0 -40L6 -30L12 -20L18 -11L24 -3L30 4L36 9L42 13L48 16L54 16L60 15L66 11L72 7L78 0L84 -7L90 -16L96 -26L102 -35L108 -46L114 -55L120 -65L126 -73L132 -81L138 -87L144 -92L150 -95L156 -96L162 -95L168 -93L174 -89L180 -83L186 -76" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 10L-180 16L-174 20L-168 23L-162 24L-156 23L-150 21L-144 16L-138 10L-132 3L-126 -5L-120 -14L-114 -24L-108 -34L-102 -44L-96 -54L-90 -63L-84 -71L-78 -77L-72 -82L-66 -86L-60 -88L-54 -88L-48 -86L-42 -82L-36 -77L-30 -71L-24 -63L-18 -54L-12 -44L-6 -34L0 -24L6 -14L12 -5L18 3L24 10L30 16L36 21L42 23L48 24L54 23L60 20L66 16L72 10L78 2L84 -6L90 -15L96 -25L102 -35L108 -45L114 -55L120 -64L126 -71L132 -78L138 -83L144 -86L150 -88L156 -88L162 -86L168 -82L174 -77L180 -70L186 -62" opacity=".52"/><path d="M-186 10L-180 16L-174 20L-168 23L-162 24L-156 23L-150 21L-144 16L-138 10L-132 3L-126 -5L-120 -14L-114 -24L-108 -34L-102 -44L-96 -54L-90 -63L-84 -71L-78 -77L-72 -82L-66 -86L-60 -88L-54 -88L-48 -86L-42 -82L-36 -77L-30 -71L-24 -63L-18 -54L-12 -44L-6 -34L0 -24L6 -14L12 -5L18 3L24 10L30 16L36 21L42 23L48 24L54 23L60 20L66 16L72 10L78 2L84 -6L90 -15L96 -25L102 -35L108 -45L114 -55L120 -64L126 -71L132 -78L138 -83L144 -86L150 -88L156 -88L162 -86L168 -82L174 -77L180 -70L186 -62" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 23L-180 27L-174 31L-168 32L-162 32L-156 29L-150 25L-144 20L-138 13L-132 5L-126 -4L-120 -14L-114 -24L-108 -34L-102 -44L-96 -53L-90 -61L-84 -68L-78 -73L-72 -77L-66 -80L-60 -80L-54 -79L-48 -75L-42 -71L-36 -64L-30 -57L-24 -48L-18 -38L-12 -28L-6 -18L0 -9L6 1L12 9L18 17L24 23L30 28L36 31L42 32L48 31L54 29L60 25L66 19L72 12L78 4L84 -5L90 -15L96 -25L102 -35L108 -45L114 -54L120 -62L126 -68L132 -74L138 -78L144 -80L150 -80L156 -78L162 -75L168 -70L174 -64L180 -56L186 -47" opacity=".52"/><path d="M-186 23L-180 27L-174 31L-168 32L-162 32L-156 29L-150 25L-144 20L-138 13L-132 5L-126 -4L-120 -14L-114 -24L-108 -34L-102 -44L-96 -53L-90 -61L-84 -68L-78 -73L-72 -77L-66 -80L-60 -80L-54 -79L-48 -75L-42 -71L-36 -64L-30 -57L-24 -48L-18 -38L-12 -28L-6 -18L0 -9L6 1L12 9L18 17L24 23L30 28L36 31L42 32L48 31L54 29L60 25L66 19L72 12L78 4L84 -5L90 -15L96 -25L102 -35L108 -45L114 -54L120 -62L126 -68L132 -74L138 -78L144 -80L150 -80L156 -78L162 -75L168 -70L174 -64L180 -56L186 -47" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 34L-180 38L-174 40L-168 40L-162 38L-156 34L-150 29L-144 23L-138 15L-132 6L-126 -4L-120 -14L-114 -24L-108 -34L-102 -43L-96 -51L-90 -58L-84 -64L-78 -69L-72 -71L-66 -72L-60 -71L-54 -68L-48 -64L-42 -58L-36 -50L-30 -42L-24 -33L-18 -23L-12 -13L-6 -3L0 7L6 16L12 23L18 30L24 35L30 38L36 40L42 40L48 38L54 34L60 29L66 22L72 14L78 5L84 -5L90 -15L96 -25L102 -35L108 -44L114 -52L120 -59L126 -65L132 -69L138 -71L144 -72L150 -71L156 -68L162 -63L168 -57L174 -50L180 -41L186 -32" opacity=".52"/><path d="M-186 34L-180 38L-174 40L-168 40L-162 38L-156 34L-150 29L-144 23L-138 15L-132 6L-126 -4L-120 -14L-114 -24L-108 -34L-102 -43L-96 -51L-90 -58L-84 -64L-78 -69L-72 -71L-66 -72L-60 -71L-54 -68L-48 -64L-42 -58L-36 -50L-30 -42L-24 -33L-18 -23L-12 -13L-6 -3L0 7L6 16L12 23L18 30L24 35L30 38L36 40L42 40L48 38L54 34L60 29L66 22L72 14L78 5L84 -5L90 -15L96 -25L102 -35L108 -44L114 -52L120 -59L126 -65L132 -69L138 -71L144 -72L150 -71L156 -68L162 -63L168 -57L174 -50L180 -41L186 -32" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 45L-180 48L-174 48L-168 46L-162 43L-156 38L-150 32L-144 24L-138 16L-132 6L-126 -4L-120 -14L-114 -24L-108 -33L-102 -42L-96 -49L-90 -55L-84 -60L-78 -63L-72 -64L-66 -63L-60 -61L-54 -57L-48 -51L-42 -44L-36 -36L-30 -27L-24 -17L-18 -7L-12 3L-6 13L0 22L6 30L12 37L18 42L24 46L30 48L36 48L42 46L48 43L54 38L60 31L66 24L72 15L78 5L84 -5L90 -15L96 -24L102 -34L108 -42L114 -50L120 -56L126 -60L132 -63L138 -64L144 -63L150 -61L156 -56L162 -51L168 -43L174 -35L180 -26L186 -16" opacity=".52"/><path d="M-186 45L-180 48L-174 48L-168 46L-162 43L-156 38L-150 32L-144 24L-138 16L-132 6L-126 -4L-120 -14L-114 -24L-108 -33L-102 -42L-96 -49L-90 -55L-84 -60L-78 -63L-72 -64L-66 -63L-60 -61L-54 -57L-48 -51L-42 -44L-36 -36L-30 -27L-24 -17L-18 -7L-12 3L-6 13L0 22L6 30L12 37L18 42L24 46L30 48L36 48L42 46L48 43L54 38L60 31L66 24L72 15L78 5L84 -5L90 -15L96 -24L102 -34L108 -42L114 -50L120 -56L126 -60L132 -63L138 -64L144 -63L150 -61L156 -56L162 -51L168 -43L174 -35L180 -26L186 -16" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 55L-180 56L-174 55L-168 52L-162 48L-156 42L-150 34L-144 26L-138 16L-132 7L-126 -3L-120 -13L-114 -23L-108 -32L-102 -39L-96 -46L-90 -51L-84 -54L-78 -56L-72 -56L-66 -54L-60 -50L-54 -45L-48 -38L-42 -30L-36 -21L-30 -11L-24 -1L-18 9L-12 19L-6 28L0 36L6 43L12 49L18 53L24 55L30 56L36 55L42 52L48 47L54 41L60 34L66 25L72 16L78 6L84 -4L90 -14L96 -24L102 -32L108 -40L114 -46L120 -51L126 -54L132 -56L138 -56L144 -53L150 -49L156 -44L162 -37L168 -29L174 -20L180 -10L186 0" opacity=".52"/><path d="M-186 55L-180 56L-174 55L-168 52L-162 48L-156 42L-150 34L-144 26L-138 16L-132 7L-126 -3L-120 -13L-114 -23L-108 -32L-102 -39L-96 -46L-90 -51L-84 -54L-78 -56L-72 -56L-66 -54L-60 -50L-54 -45L-48 -38L-42 -30L-36 -21L-30 -11L-24 -1L-18 9L-12 19L-6 28L0 36L6 43L12 49L18 53L24 55L30 56L36 55L42 52L48 47L54 41L60 34L66 25L72 16L78 6L84 -4L90 -14L96 -24L102 -32L108 -40L114 -46L120 -51L126 -54L132 -56L138 -56L144 -53L150 -49L156 -44L162 -37L168 -29L174 -20L180 -10L186 0" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 64L-180 63L-174 61L-168 57L-162 51L-156 44L-150 36L-144 27L-138 17L-132 7L-126 -3L-120 -13L-114 -22L-108 -30L-102 -37L-96 -42L-90 -46L-84 -48L-78 -48L-72 -46L-66 -43L-60 -38L-54 -31L-48 -24L-42 -15L-36 -5L-30 5L-24 15L-18 25L-12 34L-6 42L0 50L6 56L12 60L18 63L24 64L30 63L36 61L42 56L48 50L54 43L60 35L66 26L72 16L78 6L84 -4L90 -14L96 -23L102 -31L108 -37L114 -42L120 -46L126 -48L132 -48L138 -46L144 -42L150 -37L156 -31L162 -23L168 -14L174 -4L180 6L186 16" opacity=".52"/><path d="M-186 64L-180 63L-174 61L-168 57L-162 51L-156 44L-150 36L-144 27L-138 17L-132 7L-126 -3L-120 -13L-114 -22L-108 -30L-102 -37L-96 -42L-90 -46L-84 -48L-78 -48L-72 -46L-66 -43L-60 -38L-54 -31L-48 -24L-42 -15L-36 -5L-30 5L-24 15L-18 25L-12 34L-6 42L0 50L6 56L12 60L18 63L24 64L30 63L36 61L42 56L48 50L54 43L60 35L66 26L72 16L78 6L84 -4L90 -14L96 -23L102 -31L108 -37L114 -42L120 -46L126 -48L132 -48L138 -46L144 -42L150 -37L156 -31L162 -23L168 -14L174 -4L180 6L186 16" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 72L-180 70L-174 66L-168 60L-162 54L-156 46L-150 37L-144 27L-138 17L-132 7L-126 -3L-120 -12L-114 -20L-108 -27L-102 -33L-96 -37L-90 -39L-84 -40L-78 -39L-72 -36L-66 -31L-60 -25L-54 -17L-48 -9L-42 1L-36 10L-30 20L-24 30L-18 40L-12 49L-6 56L0 63L6 67L12 71L18 72L24 72L30 69L36 65L42 60L48 53L54 45L60 36L66 26L72 16L78 6L84 -4L90 -13L96 -21L102 -28L108 -33L114 -37L120 -40L126 -40L132 -39L138 -35L144 -31L150 -24L156 -17L162 -8L168 1L174 11L180 21L186 31" opacity=".52"/><path d="M-186 72L-180 70L-174 66L-168 60L-162 54L-156 46L-150 37L-144 27L-138 17L-132 7L-126 -3L-120 -12L-114 -20L-108 -27L-102 -33L-96 -37L-90 -39L-84 -40L-78 -39L-72 -36L-66 -31L-60 -25L-54 -17L-48 -9L-42 1L-36 10L-30 20L-24 30L-18 40L-12 49L-6 56L0 63L6 67L12 71L18 72L24 72L30 69L36 65L42 60L48 53L54 45L60 36L66 26L72 16L78 6L84 -4L90 -13L96 -21L102 -28L108 -33L114 -37L120 -40L126 -40L132 -39L138 -35L144 -31L150 -24L156 -17L162 -8L168 1L174 11L180 21L186 31" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 78L-180 75L-174 70L-168 63L-162 56L-156 47L-150 37L-144 27L-138 17L-132 7L-126 -2L-120 -10L-114 -18L-108 -24L-102 -28L-96 -31L-90 -32L-84 -31L-78 -29L-72 -24L-66 -18L-60 -11L-54 -3L-48 6L-42 16L-36 26L-30 36L-24 46L-18 55L-12 63L-6 69L0 74L6 78L12 80L18 80L24 78L30 74L36 69L42 63L48 55L54 46L60 36L66 26L72 16L78 6L84 -3L90 -11L96 -18L102 -24L108 -29L114 -31L120 -32L126 -31L132 -28L138 -24L144 -18L150 -10L156 -2L162 7L168 17L174 27L180 37L186 47" opacity=".52"/><path d="M-186 78L-180 75L-174 70L-168 63L-162 56L-156 47L-150 37L-144 27L-138 17L-132 7L-126 -2L-120 -10L-114 -18L-108 -24L-102 -28L-96 -31L-90 -32L-84 -31L-78 -29L-72 -24L-66 -18L-60 -11L-54 -3L-48 6L-42 16L-36 26L-30 36L-24 46L-18 55L-12 63L-6 69L0 74L6 78L12 80L18 80L24 78L30 74L36 69L42 63L48 55L54 46L60 36L66 26L72 16L78 6L84 -3L90 -11L96 -18L102 -24L108 -29L114 -31L120 -32L126 -31L132 -28L138 -24L144 -18L150 -10L156 -2L162 7L168 17L174 27L180 37L186 47" stroke-width="4" class="comet" stroke-dasharray="10 290"/><path d="M-186 84L-180 79L-174 73L-168 65L-162 57L-156 47L-150 38L-144 27L-138 18L-132 8L-126 -1L-120 -8L-114 -15L-108 -19L-102 -23L-96 -24L-90 -24L-84 -21L-78 -17L-72 -12L-66 -5L-60 3L-54 12L-48 22L-42 32L-36 42L-30 52L-24 61L-18 69L-12 76L-6 81L0 85L6 88L12 88L18 87L24 83L30 79L36 72L42 65L48 56L54 46L60 37L66 26L72 17L78 7L84 -1L90 -9L96 -15L102 -20L108 -23L114 -24L120 -23L126 -21L132 -17L138 -11L144 -4L150 4L156 13L162 23L168 33L174 43L180 53L186 62" opacity=".52"/><path d="M-186 84L-180 79L-174 73L-168 65L-162 57L-156 47L-150 38L-144 27L-138 18L-132 8L-126 -1L-120 -8L-114 -15L-108 -19L-102 -23L-96 -24L-90 -24L-84 -21L-78 -17L-72 -12L-66 -5L-60 3L-54 12L-48 22L-42 32L-36 42L-30 52L-24 61L-18 69L-12 76L-6 81L0 85L6 88L12 88L18 87L24 83L30 79L36 72L42 65L48 56L54 46L60 37L66 26L72 17L78 7L84 -1L90 -9L96 -15L102 -20L108 -23L114 -24L120 -23L126 -21L132 -17L138 -11L144 -4L150 4L156 13L162 23L168 33L174 43L180 53L186 62" stroke-width="4" class="comet" stroke-dasharray="10 290"/></g></g><g transform="translate(859 147) scale(.88) translate(-747 -171)"><g id="pink-arcade">
+  <defs>
+    <linearGradient id="pad" x2=".88" y2=".55">
+      <stop stop-color="#0b0620"/>
+      <stop offset=".5" stop-color="#37284d"/>
+      <stop offset=".67" stop-color="#0c0920"/>
+      <stop offset="1" stop-color="#171029"/>
+    </linearGradient>
+    <g id="note" fill="currentColor">
+      <ellipse cx="-1" cy="0" rx="3.8" ry="2.6" transform="rotate(-23)"/>
+      <path d="M1 -1V-14Q3-12 7-11Q11-9 8-5Q8-9 3-9V0Z"/>
+    </g>
+    <g id="pair" fill="currentColor">
+      <ellipse cx="-1.2" cy="0" rx="3.6" ry="2.7"/>
+      <ellipse cx="8.8" cy="-3" rx="3.6" ry="2.7"/>
+      <path d="M.5 0V-13L11-16V-3H9V-12L2.4-10V0Z"/>
+    </g>
+  </defs>
+  <defs>
+    <filter id="haze" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.7"/>
+    </filter>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".45" stop-color="#ebfbff"/>
+      <stop offset=".8" stop-color="#a6abdf"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion:no-preference){
+.freq{animation:freq 2s ease-in-out infinite}
+@keyframes freq{0%,100%{transform:scaleY(.34)}12.5%{transform:scaleY(.98)}25%{transform:scaleY(.45)}38%{transform:scaleY(.73)}50%{transform:scaleY(.19)}64%{transform:scaleY(1)}75%{transform:scaleY(.31)}88%{transform:scaleY(.65)}}
+.floatnote{animation:floatnote 4s linear infinite}
+@keyframes floatnote{0%{transform:translate(-13px,34px) rotate(-12deg) scale(.68);opacity:0}18%{opacity:1}46%{transform:translate(5px,-2px) rotate(11deg) scale(1.1);opacity:1}80%{opacity:.9}100%{transform:translate(23px,-48px) rotate(25deg) scale(.71);opacity:0}}
+.phones{animation:beatlight 1s ease-in-out infinite}
+@keyframes beatlight{0%,100%{opacity:.38}22%,67%{opacity:1}47%{opacity:.5}}
+
+.joy{animation:liftface 1s ease-in-out infinite}.sing{animation:sing .99s ease-in-out infinite;transform-origin:0 10px}.wink{animation:winking 2.5s ease-in-out infinite;transform-origin:30px 0}
+@keyframes liftface{50%{transform:translateY(-2.7px)}}@keyframes sing{0%,100%{transform:scaleY(.85)}25%{transform:scaleY(1.1)}60%{transform:scaleY(.45)}}
+@keyframes winking{0%,60%,100%{transform:scaleY(1)}70%,85%{transform:scaleY(.35)}}
+/* Four six-second slots. Each blink closes before the next expression opens. */
+.expression{animation:expression 24s ease-in-out infinite}
+.expression.original{animation-delay:-.15s}
+.expression.chorus{animation-delay:-18.15s}
+.expression.note-wink{animation-delay:-12.15s}
+.expression.stereo{animation-delay:-6.15s}
+@keyframes expression{
+  0%,25%,100%{opacity:0;transform:scaleY(.035)}
+  .6%,24.4%{opacity:1;transform:scaleY(1)}
+}
+}</style>
+  <g transform="translate(747 174)">
+    <g id="spectrum">
+      <g transform="translate(-110.00 0)">
+        <g class="freq" style="animation-delay:-0.000s">
+          <path d="M0 -16.32V16.32" stroke="#fd88ed" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-117.20 0)">
+        <g class="freq" style="animation-delay:-0.092s">
+          <path d="M0 -26.64V26.64" stroke="#ff99cf" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-124.40 0)">
+        <g class="freq" style="animation-delay:-0.184s">
+          <path d="M0 -41.26V41.26" stroke="#ffe1a1" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-131.60 0)">
+        <g class="freq" style="animation-delay:-0.276s">
+          <path d="M0 -32.66V32.66" stroke="#7ffff3" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-138.80 0)">
+        <g class="freq" style="animation-delay:-0.368s">
+          <path d="M0 -55.88V55.88" stroke="#58eaff" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-146.00 0)">
+        <g class="freq" style="animation-delay:-0.460s">
+          <path d="M0 -42.12V42.12" stroke="#fd88ed" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-153.20 0)">
+        <g class="freq" style="animation-delay:-0.552s">
+          <path d="M0 -27.5V27.5" stroke="#ff99cf" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-160.40 0)">
+        <g class="freq" style="animation-delay:-0.644s">
+          <path d="M0 -35.239999999999995V35.239999999999995" stroke="#ffe1a1" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-167.60 0)">
+        <g class="freq" style="animation-delay:-0.736s">
+          <path d="M0 -24.919999999999998V24.919999999999998" stroke="#7ffff3" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-174.80 0)">
+        <g class="freq" style="animation-delay:-0.828s">
+          <path d="M0 -18.04V18.04" stroke="#58eaff" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(-182.00 0)">
+        <g class="freq" style="animation-delay:-0.920s">
+          <path d="M0 -13.74V13.74" stroke="#fd88ed" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(110.00 0)">
+        <g class="freq" style="animation-delay:-0.320s">
+          <path d="M0 -16.32V16.32" stroke="#fd88ed" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(117.20 0)">
+        <g class="freq" style="animation-delay:-0.412s">
+          <path d="M0 -26.64V26.64" stroke="#ff99cf" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(124.40 0)">
+        <g class="freq" style="animation-delay:-0.504s">
+          <path d="M0 -41.26V41.26" stroke="#ffe1a1" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(131.60 0)">
+        <g class="freq" style="animation-delay:-0.596s">
+          <path d="M0 -32.66V32.66" stroke="#7ffff3" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(138.80 0)">
+        <g class="freq" style="animation-delay:-0.688s">
+          <path d="M0 -55.88V55.88" stroke="#58eaff" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(146.00 0)">
+        <g class="freq" style="animation-delay:-0.780s">
+          <path d="M0 -42.12V42.12" stroke="#fd88ed" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(153.20 0)">
+        <g class="freq" style="animation-delay:-0.872s">
+          <path d="M0 -27.5V27.5" stroke="#ff99cf" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(160.40 0)">
+        <g class="freq" style="animation-delay:-0.964s">
+          <path d="M0 -35.239999999999995V35.239999999999995" stroke="#ffe1a1" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(167.60 0)">
+        <g class="freq" style="animation-delay:-1.056s">
+          <path d="M0 -24.919999999999998V24.919999999999998" stroke="#7ffff3" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(174.80 0)">
+        <g class="freq" style="animation-delay:-1.148s">
+          <path d="M0 -18.04V18.04" stroke="#58eaff" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+      <g transform="translate(182.00 0)">
+        <g class="freq" style="animation-delay:-1.240s">
+          <path d="M0 -13.74V13.74" stroke="#fd88ed" stroke-width="4.8" stroke-dasharray="3.8 2.1"/>
+        </g>
+      </g>
+    </g>
+    <use href="#spectrum" filter="url(#glow)" opacity=".76"/>
+  </g>
+  <g transform="translate(747 171) rotate(5) scale(.91)">
+    <g class="hover">
+      <path d="M-107 -26C-114 -171 114 -171 107 -26" fill="none" stroke="#0e0722" stroke-width="19" stroke-linecap="round"/>
+      <path d="M-107 -26C-114 -171 114 -171 107 -26" fill="none" stroke="url(#ice)" stroke-width="13" stroke-linecap="round"/>
+      <path d="M-107 -26C-114 -171 114 -171 107 -26" fill="none" stroke="#17102c" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-78-103Q-8-168 75-107" stroke="white" stroke-width="2.2" fill="none" opacity=".85"/>
+      <path d="M-107 -26C-114 -171 114 -171 107 -26" stroke="#ff7de2" stroke-width="2" fill="none" class="phones"/>
+      <use href="#pilot"/>
+      <g class="expression original" opacity="1">
+          <g fill="#63fff3" class="blink">
+   <rect id="eye" x="-44" y="-21" width="19" height="37" rx="9"/>
+   <use href="#eye" transform="translate(64)"/>
+   <g filter="url(#glow)"><use href="#eye"/><use href="#eye" transform="translate(64)"/></g>
+  </g>
+  <path d="M-12 12Q-6 20 0 12Q6 20 12 12" fill="none" stroke="#70fdeb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-61 14h11M50 14h11" stroke="#ff91cb" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <g class="expression chorus" opacity="0">
+        <g class="joy">
+          <g filter="url(#glow)" opacity=".8">
+            <path d="M-47 2Q-34-22-21 2 M21 2Q34-22 47 2" fill="none" stroke="#7efff8" stroke-width="7.5" stroke-linecap="round"/>
+          </g>
+          <path d="M-47 2Q-34-22-21 2 M21 2Q34-22 47 2" fill="none" stroke="#7efff8" stroke-width="7.5" stroke-linecap="round"/>
+        </g>
+        <g class="sing">
+          <path d="M-14 9Q0 13 14 9Q12 27 0 27Q-12 27-14 9" fill="#3c153d" stroke="#7efff8" stroke-width="2.6"/>
+          <path d="M-8 20Q-1 14 8 20Q1 30-8 20" fill="#ff91d1"/>
+        </g>
+        <path d="M-56 12l-3 5m10-5-3 5m99-5-3 5m10-5-3 5" stroke="#ff87ca" stroke-linecap="round" stroke-width="3.5"/>
+      </g>
+      <g class="expression note-wink" opacity="0">
+        <g class="joy">
+          <g filter="url(#glow)" opacity=".8">
+            <g transform="translate(-31 6) rotate(-8)">
+              <path d="M0 0V-24Q12-20 13-12Q7-17 4-16V1Z" fill="#ffdf83" stroke="#ffdf83" stroke-width="1.5"/>
+              <ellipse cx="-5" cy="0" rx="9.5" ry="7.2" fill="#ffdf83"/>
+            </g>
+          </g>
+          <g transform="translate(-31 6) rotate(-8)">
+            <path d="M0 0V-24Q12-20 13-12Q7-17 4-16V1Z" fill="#ffdf83" stroke="#ffdf83" stroke-width="1.5"/>
+            <ellipse cx="-5" cy="0" rx="9.5" ry="7.2" fill="#ffdf83"/>
+          </g>
+        </g>
+        <g class="wink">
+          <g filter="url(#glow)" opacity=".8">
+            <path d="M40 -12L21 -2L42 3" fill="none" stroke="#6efcef" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <path d="M40 -12L21 -2L42 3" fill="none" stroke="#6efcef" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <path d="M-11 14Q1 27 15 10" stroke="#7cfff4" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M-56 12l-3 5m10-5-3 5m99-5-3 5m10-5-3 5" stroke="#ff87ca" stroke-linecap="round" stroke-width="3.5"/>
+      </g>
+      <g class="expression stereo" opacity="0">
+        <g filter="url(#glow)" opacity=".8">
+          <g transform="translate(-14.0 -2)">
+            <rect x="-2" y="-4" width="4.3" height="8" rx="2" class="freq" style="animation-delay:--0.100s" fill="#ff80ce"/>
+          </g>
+          <g transform="translate(-19.7 -2)">
+            <rect x="-2" y="-9" width="4.3" height="18" rx="2" class="freq" style="animation-delay:-0.035s" fill="#ff99da"/>
+          </g>
+          <g transform="translate(-25.4 -2)">
+            <rect x="-2" y="-15" width="4.3" height="30" rx="2" class="freq" style="animation-delay:-0.170s" fill="#f2beff"/>
+          </g>
+          <g transform="translate(-31.1 -2)">
+            <rect x="-2" y="-10" width="4.3" height="20" rx="2" class="freq" style="animation-delay:-0.305s" fill="#bdadff"/>
+          </g>
+          <g transform="translate(-36.8 -2)">
+            <rect x="-2" y="-13" width="4.3" height="26" rx="2" class="freq" style="animation-delay:-0.440s" fill="#62fff5"/>
+          </g>
+          <g transform="translate(-42.5 -2)">
+            <rect x="-2" y="-7" width="4.3" height="14" rx="2" class="freq" style="animation-delay:-0.575s" fill="#62fff5"/>
+          </g>
+          <g transform="translate(-48.2 -2)">
+            <rect x="-2" y="-3" width="4.3" height="6" rx="2" class="freq" style="animation-delay:-0.710s" fill="#62fff5"/>
+          </g>
+          <g transform="translate(14.0 -2)">
+            <rect x="-2" y="-4" width="4.3" height="8" rx="2" class="freq" style="animation-delay:-0.100s" fill="#ff80ce"/>
+          </g>
+          <g transform="translate(19.7 -2)">
+            <rect x="-2" y="-9" width="4.3" height="18" rx="2" class="freq" style="animation-delay:-0.235s" fill="#ff99da"/>
+          </g>
+          <g transform="translate(25.4 -2)">
+            <rect x="-2" y="-15" width="4.3" height="30" rx="2" class="freq" style="animation-delay:-0.370s" fill="#f2beff"/>
+          </g>
+          <g transform="translate(31.1 -2)">
+            <rect x="-2" y="-10" width="4.3" height="20" rx="2" class="freq" style="animation-delay:-0.505s" fill="#bdadff"/>
+          </g>
+          <g transform="translate(36.8 -2)">
+            <rect x="-2" y="-13" width="4.3" height="26" rx="2" class="freq" style="animation-delay:-0.640s" fill="#62fff5"/>
+          </g>
+          <g transform="translate(42.5 -2)">
+            <rect x="-2" y="-7" width="4.3" height="14" rx="2" class="freq" style="animation-delay:-0.775s" fill="#62fff5"/>
+          </g>
+          <g transform="translate(48.2 -2)">
+            <rect x="-2" y="-3" width="4.3" height="6" rx="2" class="freq" style="animation-delay:-0.910s" fill="#62fff5"/>
+          </g>
+        </g>
+        <g transform="translate(-14.0 -2)">
+          <rect x="-2" y="-4" width="4.3" height="8" rx="2" class="freq" style="animation-delay:--0.100s" fill="#ff80ce"/>
+        </g>
+        <g transform="translate(-19.7 -2)">
+          <rect x="-2" y="-9" width="4.3" height="18" rx="2" class="freq" style="animation-delay:-0.035s" fill="#ff99da"/>
+        </g>
+        <g transform="translate(-25.4 -2)">
+          <rect x="-2" y="-15" width="4.3" height="30" rx="2" class="freq" style="animation-delay:-0.170s" fill="#f2beff"/>
+        </g>
+        <g transform="translate(-31.1 -2)">
+          <rect x="-2" y="-10" width="4.3" height="20" rx="2" class="freq" style="animation-delay:-0.305s" fill="#bdadff"/>
+        </g>
+        <g transform="translate(-36.8 -2)">
+          <rect x="-2" y="-13" width="4.3" height="26" rx="2" class="freq" style="animation-delay:-0.440s" fill="#62fff5"/>
+        </g>
+        <g transform="translate(-42.5 -2)">
+          <rect x="-2" y="-7" width="4.3" height="14" rx="2" class="freq" style="animation-delay:-0.575s" fill="#62fff5"/>
+        </g>
+        <g transform="translate(-48.2 -2)">
+          <rect x="-2" y="-3" width="4.3" height="6" rx="2" class="freq" style="animation-delay:-0.710s" fill="#62fff5"/>
+        </g>
+        <g transform="translate(14.0 -2)">
+          <rect x="-2" y="-4" width="4.3" height="8" rx="2" class="freq" style="animation-delay:-0.100s" fill="#ff80ce"/>
+        </g>
+        <g transform="translate(19.7 -2)">
+          <rect x="-2" y="-9" width="4.3" height="18" rx="2" class="freq" style="animation-delay:-0.235s" fill="#ff99da"/>
+        </g>
+        <g transform="translate(25.4 -2)">
+          <rect x="-2" y="-15" width="4.3" height="30" rx="2" class="freq" style="animation-delay:-0.370s" fill="#f2beff"/>
+        </g>
+        <g transform="translate(31.1 -2)">
+          <rect x="-2" y="-10" width="4.3" height="20" rx="2" class="freq" style="animation-delay:-0.505s" fill="#bdadff"/>
+        </g>
+        <g transform="translate(36.8 -2)">
+          <rect x="-2" y="-13" width="4.3" height="26" rx="2" class="freq" style="animation-delay:-0.640s" fill="#62fff5"/>
+        </g>
+        <g transform="translate(42.5 -2)">
+          <rect x="-2" y="-7" width="4.3" height="14" rx="2" class="freq" style="animation-delay:-0.775s" fill="#62fff5"/>
+        </g>
+        <g transform="translate(48.2 -2)">
+          <rect x="-2" y="-3" width="4.3" height="6" rx="2" class="freq" style="animation-delay:-0.910s" fill="#62fff5"/>
+        </g>
+        <path d="M-10 15Q-2 21 10 13" fill="none" stroke="#7efffa" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g transform="scale(-1 1)">
+        <g transform="translate(-89 -5) rotate(-10)">
+          <rect x="-16" width="33" height="79" y="-39" rx="16" fill="url(#pad)" stroke="#130924" stroke-width="3"/>
+          <path d="M6 -33Q-2 0 6 31" stroke="#685580" stroke-width="2.5" fill="none"/>
+          <rect x="-23" y="-34" width="24" height="67" rx="12" fill="url(#ice)" stroke="#140b26" stroke-width="2.8"/>
+          <rect x="-25" y="-24" width="16" height="48" rx="8" fill="url(#pad)" stroke="#ff7de2" stroke-width="2"/>
+          <path d="M-19-15V12" stroke="#ff7de2" stroke-width="4.5" class="phones" stroke-linecap="round"/>
+          <path d="M-18-30L-11-38L-12-44" stroke="url(#ice)" stroke-width="6" fill="none" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="scale(1 1)">
+        <g transform="translate(-89 -5) rotate(-10)">
+          <rect x="-16" width="33" height="79" y="-39" rx="16" fill="url(#pad)" stroke="#130924" stroke-width="3"/>
+          <path d="M6 -33Q-2 0 6 31" stroke="#685580" stroke-width="2.5" fill="none"/>
+          <rect x="-23" y="-34" width="24" height="67" rx="12" fill="url(#ice)" stroke="#140b26" stroke-width="2.8"/>
+          <rect x="-25" y="-24" width="16" height="48" rx="8" fill="url(#pad)" stroke="#ff7de2" stroke-width="2"/>
+          <path d="M-19-15V12" stroke="#ff7de2" stroke-width="4.5" class="phones" stroke-linecap="round"/>
+          <path d="M-18-30L-11-38L-12-44" stroke="url(#ice)" stroke-width="6" fill="none" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g transform="translate(-20 -32)">
+        <rect class="freq" style="animation-delay:-0.0s" x="-1.4" y="-2" width="2.8" height="4" rx="1.4" fill="#fff9ce"/>
+      </g>
+      <g transform="translate(-15 -32)">
+        <rect class="freq" style="animation-delay:-0.093s" x="-1.4" y="-4" width="2.8" height="8" rx="1.4" fill="#ff7de2"/>
+      </g>
+      <g transform="translate(-10 -32)">
+        <rect class="freq" style="animation-delay:-0.186s" x="-1.4" y="-7" width="2.8" height="14" rx="1.4" fill="#ff7de2"/>
+      </g>
+      <g transform="translate(-5 -32)">
+        <rect class="freq" style="animation-delay:-0.279s" x="-1.4" y="-4" width="2.8" height="8" rx="1.4" fill="#fff9ce"/>
+      </g>
+      <g transform="translate(0 -32)">
+        <rect class="freq" style="animation-delay:-0.372s" x="-1.4" y="-8" width="2.8" height="16" rx="1.4" fill="#ff7de2"/>
+      </g>
+      <g transform="translate(5 -32)">
+        <rect class="freq" style="animation-delay:-0.46499999999999997s" x="-1.4" y="-5" width="2.8" height="10" rx="1.4" fill="#ff7de2"/>
+      </g>
+      <g transform="translate(10 -32)">
+        <rect class="freq" style="animation-delay:-0.558s" x="-1.4" y="-3" width="2.8" height="6" rx="1.4" fill="#fff9ce"/>
+      </g>
+      <g transform="translate(15 -32)">
+        <rect class="freq" style="animation-delay:-0.651s" x="-1.4" y="-6" width="2.8" height="12" rx="1.4" fill="#ff7de2"/>
+      </g>
+      <g transform="translate(20 -32)">
+        <rect class="freq" style="animation-delay:-0.744s" x="-1.4" y="-2" width="2.8" height="4" rx="1.4" fill="#ff7de2"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(860 115)">
+    <g class="floatnote" style="animation-delay:-1.510s">
+      <g transform="scale(0.94) rotate(6)" color="#ff71eb">
+        <use href="#pair" filter="url(#haze)" stroke="#ff71eb" stroke-width="2.2"/>
+        <use href="#pair" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#pair" stroke="#ff71eb" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(874 85)">
+    <g class="floatnote" style="animation-delay:-2.900s">
+      <g transform="scale(1.12) rotate(-9)" color="#93ffff">
+        <use href="#note" filter="url(#haze)" stroke="#93ffff" stroke-width="2.2"/>
+        <use href="#note" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#note" stroke="#93ffff" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(891 104)">
+    <g class="floatnote" style="animation-delay:-0.290s">
+      <g transform="scale(0.64) rotate(21)" color="#ffcc88">
+        <use href="#note" filter="url(#haze)" stroke="#ffcc88" stroke-width="2.2"/>
+        <use href="#note" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#note" stroke="#ffcc88" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(897 62)">
+    <g class="floatnote" style="animation-delay:-1.680s">
+      <g transform="scale(1.06) rotate(7)" color="#ffe9ff">
+        <use href="#pair" filter="url(#haze)" stroke="#ffe9ff" stroke-width="2.2"/>
+        <use href="#pair" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#pair" stroke="#ffe9ff" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(915 57)">
+    <g class="floatnote" style="animation-delay:-3.070s">
+      <g transform="scale(0.72) rotate(-6)" color="#ff71eb">
+        <use href="#pair" filter="url(#haze)" stroke="#ff71eb" stroke-width="2.2"/>
+        <use href="#pair" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#pair" stroke="#ff71eb" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(877 57)">
+    <g class="floatnote" style="animation-delay:-0.460s">
+      <g transform="scale(0.53) rotate(18)" color="#93ffff">
+        <use href="#note" filter="url(#haze)" stroke="#93ffff" stroke-width="2.2"/>
+        <use href="#note" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#note" stroke="#93ffff" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(924 85)">
+    <g class="floatnote" style="animation-delay:-1.850s">
+      <g transform="scale(0.67) rotate(1)" color="#ffcc88">
+        <use href="#note" filter="url(#haze)" stroke="#ffcc88" stroke-width="2.2"/>
+        <use href="#note" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#note" stroke="#ffcc88" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(850 69)">
+    <g class="floatnote" style="animation-delay:-3.240s">
+      <g transform="scale(0.53) rotate(3)" color="#ffe9ff">
+        <use href="#pair" filter="url(#haze)" stroke="#ffe9ff" stroke-width="2.2"/>
+        <use href="#pair" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#pair" stroke="#ffe9ff" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(608 104)">
+    <g class="floatnote" style="animation-delay:-0.630s">
+      <g transform="scale(0.86) rotate(-19)" color="#ff71eb">
+        <use href="#pair" filter="url(#haze)" stroke="#ff71eb" stroke-width="2.2"/>
+        <use href="#pair" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#pair" stroke="#ff71eb" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(589 80)">
+    <g class="floatnote" style="animation-delay:-2.020s">
+      <g transform="scale(0.74) rotate(12)" color="#93ffff">
+        <use href="#note" filter="url(#haze)" stroke="#93ffff" stroke-width="2.2"/>
+        <use href="#note" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#note" stroke="#93ffff" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(618 64)">
+    <g class="floatnote" style="animation-delay:-3.410s">
+      <g transform="scale(0.53) rotate(-16)" color="#ffcc88">
+        <use href="#note" filter="url(#haze)" stroke="#ffcc88" stroke-width="2.2"/>
+        <use href="#note" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#note" stroke="#ffcc88" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(580 125)">
+    <g class="floatnote" style="animation-delay:-0.800s">
+      <g transform="scale(0.57) rotate(8)" color="#ffe9ff">
+        <use href="#pair" filter="url(#haze)" stroke="#ffe9ff" stroke-width="2.2"/>
+        <use href="#pair" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#pair" stroke="#ffe9ff" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(634 57)">
+    <g class="floatnote" style="animation-delay:-2.190s">
+      <g transform="scale(0.68) rotate(3)" color="#ff71eb">
+        <use href="#pair" filter="url(#haze)" stroke="#ff71eb" stroke-width="2.2"/>
+        <use href="#pair" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#pair" stroke="#ff71eb" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(847 57)">
+    <g class="floatnote" style="animation-delay:-3.580s">
+      <g transform="scale(0.55) rotate(12)" color="#93ffff">
+        <use href="#note" filter="url(#haze)" stroke="#93ffff" stroke-width="2.2"/>
+        <use href="#note" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#note" stroke="#93ffff" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(907 124)">
+    <g class="floatnote" style="animation-delay:-0.970s">
+      <g transform="scale(0.72) rotate(18)" color="#ffcc88">
+        <use href="#note" filter="url(#haze)" stroke="#ffcc88" stroke-width="2.2"/>
+        <use href="#note" stroke="#1b0c39" stroke-width="2.5"/>
+        <use href="#note" stroke="#ffcc88" stroke-width=".7"/>
+      </g>
+    </g>
+  </g>
+</g></g></svg>
