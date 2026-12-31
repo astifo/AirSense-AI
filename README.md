@@ -1,4 +1,4 @@
-<img src=".github/astifo/banner.svg" alt="AirSense-AI · Astifo" width="100%">
+<img src=".github/astifo/banner.svg" alt="AirSense-AI · Astifo" title="Scout with the Astifo butterfly clasp" width="100%">
 
 # AirSense-AI
 Cygnix'26
